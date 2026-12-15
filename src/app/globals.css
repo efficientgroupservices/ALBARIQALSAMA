@@ -1376,3 +1376,74 @@ button {
     position: static;
   }
 }
+
+/* ---------- Top bar (contact details and social profiles, above the header) ---------- */
+.topbar {
+  background: var(--navy);
+  color: var(--on-navy);
+  font-size: 0.875rem;
+  line-height: 1.4;
+}
+.topbar__bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 40px;
+}
+.topbar__contact {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  min-width: 0;
+}
+.topbar__contact li,
+.topbar__contact a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+}
+.topbar a {
+  color: inherit;
+  text-decoration: none;
+}
+.topbar a:hover {
+  color: var(--white);
+}
+.topbar a:focus-visible {
+  outline: 2px solid var(--white);
+  outline-offset: 2px;
+}
+.topbar__social {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-right: -8px;
+}
+.topbar__social a {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  color: var(--white);
+}
+.topbar__social a:hover {
+  background: rgb(255 255 255 / 0.14);
+}
+@media (max-width: 1140px) {
+  .topbar__hours {
+    display: none !important;
+  }
+}
+@media (max-width: 680px) {
+  .topbar__email {
+    display: none !important;
+  }
+}
+@media print {
+  .topbar {
+    display: none;
+  }
+}
