@@ -24,7 +24,7 @@ export const company = {
   phone: "+971 50 166 6879" as Unverified<string>,
   /** International format, e.g. "+971 50 123 4567" */
   whatsapp: "+971 50 166 6879" as Unverified<string>,
-  email: null as Unverified<string>,
+  email: "info@albariqalsama.com" as Unverified<string>,
   /** Registered address, e.g. "Office 10, Example Building, Al Qusais, Dubai" */
   address:
     "Office No. 209, Sharjah Islamic Building, Al Qusais 2, near Al Tawar Centre, Dubai, United Arab Emirates" as Unverified<string>,

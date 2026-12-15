@@ -64,7 +64,7 @@ If Cloudflare or another proxy sits in front of Nginx, set up Nginx `real_ip` as
 
 | Item | Where |
 |---|---|
-| Email and map link (address and hours are done) | `src/data/company.ts` |
+| Map link (email, address and hours are done) | `src/data/company.ts` |
 | Confirm the phone and WhatsApp number | `src/data/company.ts` |
 | Licence check: AC installation, electrical, general maintenance | `licence` in `src/data/company.ts` |
 | Sectors the company can serve | `industries` in `src/data/services.ts` |
