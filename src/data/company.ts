@@ -46,7 +46,9 @@ export const company = {
   mapEmbedUrl: null as Unverified<string>,
 
   /** Only genuine company profiles, e.g. { name: "LinkedIn", url: "https://..." } */
-  social: [] as { name: string; url: string }[],
+  social: [
+    { name: "Facebook", url: "https://www.facebook.com/albariqalsama" },
+  ] as { name: string; url: string }[],
 
   /** Shown in the footer and on the documents page once filled in. */
   tradeLicence: null as Unverified<{
