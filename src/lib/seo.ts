@@ -40,6 +40,7 @@ export function businessSchema() {
       ...(company.address
         ? { streetAddress: company.address.replace(`, ${company.location}`, "") }
         : {}),
+      ...(company.poBox ? { postOfficeBoxNumber: company.poBox } : {}),
       addressLocality: company.city,
       addressCountry: "AE",
     },

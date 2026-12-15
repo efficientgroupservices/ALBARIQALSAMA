@@ -31,6 +31,7 @@ export function ContactList({ full = false }: { full?: boolean }) {
     },
     { icon: "pin", label: "Location", value: company.address ?? company.location },
   ];
+  if (company.poBox) rows.push({ icon: "mail", label: "P.O. Box", value: `P.O. Box ${company.poBox}, ${company.city}` });
   if (full) rows.push({ icon: "clock", label: "Working hours", value: company.hours ?? <Pending /> });
 
   return (

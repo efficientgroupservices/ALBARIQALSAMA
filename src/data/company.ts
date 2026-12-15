@@ -28,6 +28,8 @@ export const company = {
   /** Registered address, e.g. "Office 10, Example Building, Al Qusais, Dubai" */
   address:
     "Office No. 209, Sharjah Islamic Building, Al Qusais 2, near Al Tawar Centre, Dubai, United Arab Emirates" as Unverified<string>,
+  /** P.O. Box number only, e.g. "12345". Shown as "P.O. Box 12345, Dubai". */
+  poBox: "20835" as Unverified<string>,
   /** e.g. "Monday to Saturday, 8:00 am to 6:00 pm" */
   hours: "Monday to Saturday, 9:00 am to 6:00 pm" as Unverified<string>,
   /** The same hours for Google's business data. Keep in step with `hours`. Times in 24-hour format. */
