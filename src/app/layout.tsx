@@ -7,7 +7,7 @@ import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { company } from "@/data/company";
 import { businessSchema } from "@/lib/seo";
-import { gaId, hasDomain, siteUrl } from "@/lib/site";
+import { gaId, siteUrl } from "@/lib/site";
 import "./globals.css";
 
 const inter = localFont({
@@ -23,7 +23,6 @@ export const metadata: Metadata = {
   description: company.positioning,
   applicationName: company.name,
   formatDetection: { telephone: false },
-  robots: hasDomain ? undefined : { index: false, follow: false },
   verification: process.env.GOOGLE_SITE_VERIFICATION
     ? { google: process.env.GOOGLE_SITE_VERIFICATION }
     : undefined,

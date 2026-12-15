@@ -10,3 +10,4 @@ public/photos/web
 next-env.d.ts
 .DS_Store
 npm-debug.log*
+facebook-posts

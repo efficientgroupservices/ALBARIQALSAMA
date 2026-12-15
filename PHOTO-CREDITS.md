@@ -14,7 +14,6 @@ They are stock images. They do not show ALBARIQ ALSAMA staff or projects, so rep
 | `carpenter.jpg` | Paul Trienekens | [View](https://unsplash.com/photos/man-using-sander-on-beige-wooden-surface-mLO6ILUbADA) |
 | `joinery.jpg` | Craft Kitties | [View](https://unsplash.com/photos/person-marking-wooden-board-with-pencil-GfYA6q5ESLI) |
 | `wood-floor.jpg` | Jurre Houtkamp | [View](https://unsplash.com/photos/brown-wooden-floor-610ZXDQRt0Y) |
-| `site-team.jpg` | alan boyce | [View](https://unsplash.com/photos/two-construction-workers-review-plans-on-a-tablet-gyrKtgqMChY) |
 | `tool-belt.jpg` | Kevin Grieve | [View](https://unsplash.com/photos/man-in-black-crew-neck-shirt-holding-black-and-yellow-power-tool-3CKZS3-o3XU) |
 | `plan-review.jpg` | GN Group | [View](https://unsplash.com/photos/man-reviews-blueprints-at-construction-site-9gCRnfwSkwo) |
 | `dubai.jpg` | David Rodrigo | [View](https://unsplash.com/photos/burj-khalifa-and-highway-in-dubai-Fr6zexbmjmc) |

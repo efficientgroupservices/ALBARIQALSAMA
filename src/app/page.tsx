@@ -201,8 +201,8 @@ export default function Home() {
       <section className="section section--grey">
         <div className="wrap split split--even">
           <Photo
-            name="site-team"
-            alt="Two site workers in hard hats and high-visibility vests checking a plan on a tablet"
+            name="plan-review"
+            alt="Man in blue workwear reviewing a printed floor plan beside a window"
             sizes="(max-width: 900px) 100vw, 580px"
             className="photo--square"
           />

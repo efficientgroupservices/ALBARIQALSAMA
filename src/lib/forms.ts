@@ -1,7 +1,7 @@
 import "server-only";
 import { createHmac, randomBytes, timingSafeEqual } from "node:crypto";
 import nodemailer from "nodemailer";
-import { hasDomain, siteUrl } from "./site";
+import { siteUrl } from "./site";
 
 /* ---------- Signed form token: blocks bots that post without opening the page ---------- */
 
@@ -71,7 +71,7 @@ export async function readForm(
   let sameSite = false;
   try {
     const from = new URL(origin ?? "").host;
-    sameSite = from === host || (hasDomain && from === new URL(siteUrl).host);
+    sameSite = from === host || from === new URL(siteUrl).host;
   } catch {
     // A missing or malformed origin is treated as another site.
   }

@@ -41,8 +41,8 @@ export default function About() {
       <section className="section section--grey">
         <div className="wrap split split--even">
           <Photo
-            name="plan-review"
-            alt="Man in blue workwear reviewing a printed floor plan beside a window"
+            name="pipework"
+            alt="Water pipes, valves and gauges in a building plant room"
             sizes="(max-width: 900px) 100vw, 580px"
             className="photo--tall"
           />

@@ -315,42 +315,17 @@ button {
 
 /* ---------- Logo ---------- */
 .logo {
-  display: inline-flex;
-  align-items: center;
-  gap: 12px;
-  color: var(--navy);
-  line-height: 1.2;
-}
-.logo svg {
-  flex: none;
-}
-.logo__plate {
-  fill: var(--navy);
-}
-.logo__mark {
-  fill: var(--white);
-}
-.logo__text {
-  display: grid;
-}
-.logo__text strong {
-  font-size: 1.0625rem;
-  font-weight: 700;
-  letter-spacing: 0.01em;
-}
-.logo__text span {
-  font-size: 0.6875rem;
-  font-weight: 500;
-  letter-spacing: 0.045em;
+  display: block;
+  width: auto;
+  height: 46px;
+  fill: #042a52;
 }
 .logo--inverse {
-  color: var(--white);
-}
-.logo--inverse .logo__plate {
+  height: 54px;
   fill: var(--white);
 }
-.logo--inverse .logo__mark {
-  fill: var(--navy);
+.logo__sweep {
+  fill: #ff8600;
 }
 
 /* ---------- Header ---------- */
@@ -1132,7 +1107,7 @@ button {
 }
 
 /* ---------- Tablet ---------- */
-@media (max-width: 1080px) {
+@media (max-width: 1140px) {
   .header__toggle {
     display: inline-flex;
     align-items: center;
@@ -1258,17 +1233,7 @@ button {
     --header: 70px;
   }
   .logo {
-    gap: 10px;
-  }
-  .logo svg {
-    width: 38px;
-    height: 38px;
-  }
-  .logo__text strong {
-    font-size: 0.9688rem;
-  }
-  .logo__text span {
-    font-size: 0.625rem;
+    height: 42px;
   }
   .trades ul {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1353,6 +1318,12 @@ button {
   }
   .section--navy .schedule td[data-label]::before {
     color: var(--white);
+  }
+}
+
+@media (max-width: 374px) {
+  .logo {
+    height: 9.4vw;
   }
 }
 

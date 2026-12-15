@@ -1,8 +1,6 @@
-const configured = process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/+$/, "");
-
-/** True once the real domain is set. Until then search engines are told to stay out. */
-export const hasDomain = Boolean(configured);
-export const siteUrl = configured || "http://localhost:3000";
+/** The live domain. Set NEXT_PUBLIC_SITE_URL only to build for a different address. */
+export const siteUrl =
+  process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/+$/, "") || "https://albariqalsama.com";
 
 export const gaId = /^G-[A-Z0-9]+$/.test(process.env.NEXT_PUBLIC_GA_ID ?? "")
   ? process.env.NEXT_PUBLIC_GA_ID!

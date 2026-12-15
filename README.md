@@ -23,7 +23,6 @@ DigitalOcean App Platform, as a **Static Site**:
 | Source | this GitHub repo, branch `main` |
 | Build command | `npm run build` |
 | Output directory | `dist` |
-| Environment variable | `NEXT_PUBLIC_SITE_URL` = the final domain, with https |
 
 Every push to `main` publishes the site again.
 
@@ -69,13 +68,11 @@ If Cloudflare or another proxy sits in front of Nginx, set up Nginx `real_ip` as
 | Licence check: AC installation, electrical, general maintenance | `licence` in `src/data/company.ts` |
 | Sectors the company can serve | `industries` in `src/data/services.ts` |
 | Legal review of the three policy pages, then `legalTextReviewed = true` | `src/data/company.ts` |
-| Domain (`NEXT_PUBLIC_SITE_URL`) | DigitalOcean settings, or `.env.production` |
 | SMTP and `FORM_SECRET`, server version only | `.env.production` |
-| Official logo | `src/components/Logo.tsx`, `src/app/icon.svg`, `src/app/apple-icon.png`, `public/icon-512.png`, `public/og.png` |
 | Real company photos (same file names) | `public/photos` |
 
 Details left as `null` show a "To be confirmed" label and stay out of the Google business data.
-Until `NEXT_PUBLIC_SITE_URL` is set, search engines are told not to index the site.
+The site is built for `https://albariqalsama.com`.
 
 ## Optional features
 
