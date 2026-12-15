@@ -1,0 +1,32 @@
+{
+  "name": "albariq-alsama-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Corporate website for ALBARIQ ALSAMA TECHNICAL SERVICES CO., Dubai",
+  "engines": {
+    "node": ">=20.11"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "photos": "node scripts/fetch-photos.mjs",
+    "prebuild": "node scripts/fetch-photos.mjs",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "next": "^16.5.1",
+    "nodemailer": "^10.6.7",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "server-only": "^0.0.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/nodemailer": "^8.0.2",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^7.0.2"
+  }
+}

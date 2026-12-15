@@ -1,0 +1,99 @@
+{
+  "rooftop-ac": {
+    "id": "photo-1642749776312-aa42ce20c9f5",
+    "width": 2000,
+    "height": 1333,
+    "focus": "55% 60%",
+    "credit": "Singapore Stock Photos",
+    "page": "https://unsplash.com/photos/a-couple-of-men-standing-on-top-of-a-roof-iS5GDeLDk0E"
+  },
+  "ac-service": {
+    "id": "photo-1792799881226-e841c0f9c125",
+    "width": 2000,
+    "height": 1333,
+    "credit": "Joel Muniz",
+    "page": "https://unsplash.com/photos/technician-servicing-outdoor-air-conditioning-unit-8RbiLgfqoqQ"
+  },
+  "ac-units": {
+    "id": "photo-1776860150250-757406c52438",
+    "width": 2000,
+    "height": 1125,
+    "credit": "alpha innotec",
+    "page": "https://unsplash.com/photos/three-gray-air-conditioning-units-mounted-on-a-white-wall-VsjNRXO_c2w"
+  },
+  "ducting": {
+    "id": "photo-1785682118449-21da8825754d",
+    "width": 2000,
+    "height": 1333,
+    "focus": "40% 60%",
+    "credit": "Valentin Lacoste",
+    "page": "https://unsplash.com/photos/construction-worker-on-lift-installing-ceiling-components-5l991aLrCJ8"
+  },
+  "plumber": {
+    "id": "photo-1749532125405-70950966b0e5",
+    "width": 2000,
+    "height": 1333,
+    "focus": "60% 50%",
+    "credit": "bhagya laxmi",
+    "page": "https://unsplash.com/photos/a-plumber-repairs-plumbing-in-a-bathroom-jaP5ClBdIyU"
+  },
+  "pipework": {
+    "id": "photo-1650551182991-b07558247564",
+    "width": 2000,
+    "height": 1333,
+    "credit": "Immo Wegmann",
+    "page": "https://unsplash.com/photos/pipes-and-valves-in-a-room-with-orange-table-U0jpGKtMtWE"
+  },
+  "carpenter": {
+    "id": "photo-1561297331-a9c00b9c2c44",
+    "width": 2000,
+    "height": 1333,
+    "credit": "Paul Trienekens",
+    "page": "https://unsplash.com/photos/man-using-sander-on-beige-wooden-surface-mLO6ILUbADA"
+  },
+  "joinery": {
+    "id": "photo-1659930087003-2d64e33181f7",
+    "width": 2000,
+    "height": 1333,
+    "credit": "Craft Kitties",
+    "page": "https://unsplash.com/photos/person-marking-wooden-board-with-pencil-GfYA6q5ESLI"
+  },
+  "wood-floor": {
+    "id": "photo-1575204015311-0fe377370780",
+    "width": 2000,
+    "height": 1333,
+    "credit": "Jurre Houtkamp",
+    "page": "https://unsplash.com/photos/brown-wooden-floor-610ZXDQRt0Y"
+  },
+  "site-team": {
+    "id": "photo-1778074762022-c33cc42f79ae",
+    "width": 2000,
+    "height": 1333,
+    "credit": "alan boyce",
+    "page": "https://unsplash.com/photos/two-construction-workers-review-plans-on-a-tablet-gyrKtgqMChY"
+  },
+  "tool-belt": {
+    "id": "photo-1625148230889-8195e85aae6b",
+    "width": 2000,
+    "height": 1333,
+    "focus": "60% 50%",
+    "credit": "Kevin Grieve",
+    "page": "https://unsplash.com/photos/man-in-black-crew-neck-shirt-holding-black-and-yellow-power-tool-3CKZS3-o3XU"
+  },
+  "plan-review": {
+    "id": "photo-1772442198624-4fc4d7281e89",
+    "width": 1500,
+    "height": 2000,
+    "focus": "50% 40%",
+    "credit": "GN Group",
+    "page": "https://unsplash.com/photos/man-reviews-blueprints-at-construction-site-9gCRnfwSkwo"
+  },
+  "dubai": {
+    "id": "photo-1512453979798-5ea266f8880c",
+    "width": 2000,
+    "height": 1333,
+    "focus": "50% 60%",
+    "credit": "David Rodrigo",
+    "page": "https://unsplash.com/photos/burj-khalifa-and-highway-in-dubai-Fr6zexbmjmc"
+  }
+}
