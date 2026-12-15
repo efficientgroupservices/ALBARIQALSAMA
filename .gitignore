@@ -1,6 +1,8 @@
 node_modules
 .next
 out
+dist
+public/photos/web
 .env
 .env.local
 .env.production

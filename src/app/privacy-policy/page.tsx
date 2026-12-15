@@ -3,7 +3,7 @@ import { LegalContact } from "@/components/LegalContact";
 import { LegalPage } from "@/components/LegalPage";
 import { company } from "@/data/company";
 import { pageMeta } from "@/lib/seo";
-import { gaId, turnstileSiteKey } from "@/lib/site";
+import { emailForms, gaId, turnstileSiteKey } from "@/lib/site";
 
 export const metadata = pageMeta(
   "Privacy Policy",
@@ -36,15 +36,16 @@ export default function Privacy() {
         </li>
         <li>
           <strong>Job applications:</strong> your name, email address, mobile number, current location, trade,
-          experience and the CV you attach.
+          experience and the CV you {emailForms ? "attach" : "send us"}.
         </li>
         <li>
           <strong>Calls and WhatsApp:</strong> your number and what you tell us.
         </li>
       </ul>
       <p>
-        When you submit a form, our server uses your IP address for a short time to limit repeated submissions. Our
-        hosting provider may also keep standard technical logs.
+        {emailForms &&
+          "When you submit a form, our server uses your IP address for a short time to limit repeated submissions. "}
+        Our hosting provider may keep standard technical logs, which can include IP addresses.
       </p>
       <p>
         Please do not send passport copies, Emirates ID copies, bank details or health information through this
@@ -53,8 +54,9 @@ export default function Privacy() {
 
       <h2>How form information is handled</h2>
       <p>
-        Forms travel to this website over an encrypted connection, and the website passes them to our company by
-        email. The website does not keep a database of requests, applications or CVs.
+        {emailForms
+          ? "Forms travel to this website over an encrypted connection, and the website passes them to our company by email. The website does not keep a database of requests, applications or CVs."
+          : "Our forms do not send anything to this website. They prepare a message on your own device and open WhatsApp, where you decide whether to send it. We receive what you send in that chat."}
       </p>
 
       <h2>How we use information</h2>
@@ -70,7 +72,15 @@ export default function Privacy() {
       <h2>Third-party services</h2>
       <ul>
         <li>
-          <strong>Hosting and email providers</strong> process information so that the website and our email work.
+          {emailForms ? (
+            <>
+              <strong>Hosting and email providers</strong> process information so that the website and our email work.
+            </>
+          ) : (
+            <>
+              <strong>Our hosting provider</strong> processes technical information so that the website works.
+            </>
+          )}
         </li>
         <li>
           <strong>WhatsApp</strong> handles messages you send there under its own privacy policy.
@@ -104,8 +114,8 @@ export default function Privacy() {
 
       <h2>How we protect it</h2>
       <p>
-        We use encrypted connections, spam controls and checks on uploaded files, and limit access to people who need
-        the information. No online service can be completely secure, so please share only what is needed.
+        We use encrypted connections{emailForms && ", spam controls and checks on uploaded files"}, and limit access
+        to people who need the information. No online service can be completely secure, so please share only what is needed.
       </p>
 
       <h2>Your choices</h2>

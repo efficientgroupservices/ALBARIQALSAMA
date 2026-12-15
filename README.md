@@ -8,27 +8,34 @@ Node 20.11 or newer.
 
 ```bash
 npm install
-npm run photos   # saves the stock photos into public/photos
+npm run photos   # saves the stock photos and makes small web copies
 npm run dev      # http://localhost:3000
 ```
 
-## Put it live on DigitalOcean App Platform
+## Put it live: free static site (default)
 
-Create it as a **Web Service**, not a Static Site: the forms need a running server.
+`npm run build` writes the whole website to the `dist` folder as plain files. In this mode the contact and careers forms open WhatsApp with the details filled in, and candidates attach their CV in the chat.
+
+DigitalOcean App Platform, as a **Static Site**:
 
 | Setting | Value |
 |---|---|
 | Source | this GitHub repo, branch `main` |
 | Build command | `npm run build` |
-| Run command | `npm run start` |
-| HTTP port | `3000` |
-| Instances | 1 |
+| Output directory | `dist` |
+| Environment variable | `NEXT_PUBLIC_SITE_URL` = the final domain, with https |
 
-Add the variables from `.env.example` under Environment Variables. Set `CLIENT_IP_HEADER` to `do-connecting-ip`, mark `SMTP_PASS` and `FORM_SECRET` as encrypted, and make the `NEXT_PUBLIC_` values available at build time.
+Every push to `main` publishes the site again.
 
-## Put it live on your own server
+## Put it live: server version (email forms and CV upload)
 
-1. Copy `.env.example` to `.env.production` on the server and fill it in.
+Set `SITE_MODE=server` and the forms send email instead. This needs a running server.
+
+On App Platform create a **Web Service**: build `npm run build`, run `npm run start`, HTTP port `3000`, 1 instance. Add the variables from `.env.example`, including `SITE_MODE=server` (also at build time) and `CLIENT_IP_HEADER=do-connecting-ip`. Mark `SMTP_PASS` and `FORM_SECRET` as encrypted.
+
+On your own server:
+
+1. Copy `.env.example` to `.env.production`, fill it in and set `SITE_MODE=server`.
 2. Build and start:
 
 ```bash
@@ -36,8 +43,6 @@ npm ci
 npm run build
 npm run start    # port 3000; keep it running with PM2 behind Nginx
 ```
-
-`NEXT_PUBLIC_` values are read during the build, so rebuild after changing one.
 
 Nginx must pass these headers, and allow CV uploads:
 
@@ -53,6 +58,8 @@ location / {
 
 If Cloudflare or another proxy sits in front of Nginx, set up Nginx `real_ip` as well, so the form limit counts each visitor separately.
 
+`NEXT_PUBLIC_` values and `SITE_MODE` are read during the build, so rebuild after changing one.
+
 ## Before launch
 
 | Item | Where |
@@ -62,7 +69,8 @@ If Cloudflare or another proxy sits in front of Nginx, set up Nginx `real_ip` as
 | Licence check: AC installation, electrical, general maintenance | `licence` in `src/data/company.ts` |
 | Sectors the company can serve | `industries` in `src/data/services.ts` |
 | Legal review of the three policy pages, then `legalTextReviewed = true` | `src/data/company.ts` |
-| Domain, SMTP and `FORM_SECRET` | `.env.production` |
+| Domain (`NEXT_PUBLIC_SITE_URL`) | DigitalOcean settings, or `.env.production` |
+| SMTP and `FORM_SECRET`, server version only | `.env.production` |
 | Official logo | `src/components/Logo.tsx`, `src/app/icon.svg`, `src/app/apple-icon.png`, `public/icon-512.png`, `public/og.png` |
 | Real company photos (same file names) | `public/photos` |
 
@@ -74,13 +82,13 @@ Until `NEXT_PUBLIC_SITE_URL` is set, search engines are told not to index the si
 - **Company documents page:** add the documents and set `documents.enabled` to `true` in `src/data/company.ts`. Until then `/company-documents` returns "not found".
 - **Vacancies:** add genuine roles in `src/data/vacancies.ts`.
 - **Google Analytics:** set `NEXT_PUBLIC_GA_ID`. The consent banner and the cookie policy text switch on with it.
-- **Cloudflare Turnstile:** set both Turnstile keys for extra spam protection.
+- **Cloudflare Turnstile:** set both Turnstile keys for extra spam protection (server version only).
 - **Social profiles:** add them to `company.social`.
 
 ## Where things are
 
 ```
-src/app          pages, API routes, stylesheet
+src/app          pages, stylesheet, form handlers (route.server.ts, server version only)
 src/components   header, footer, forms, shared sections
 src/data         company details, services, vacancies, photos
 src/lib          SEO, form security, email

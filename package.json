@@ -7,6 +7,7 @@
     "node": ">=20.11"
   },
   "scripts": {
+    "predev": "node scripts/fetch-photos.mjs",
     "dev": "next dev",
     "photos": "node scripts/fetch-photos.mjs",
     "prebuild": "node scripts/fetch-photos.mjs",

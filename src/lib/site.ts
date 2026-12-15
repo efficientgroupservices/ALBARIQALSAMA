@@ -10,6 +10,12 @@ export const gaId = /^G-[A-Z0-9]+$/.test(process.env.NEXT_PUBLIC_GA_ID ?? "")
 
 export const turnstileSiteKey = process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY || null;
 
+/** "static": the forms open WhatsApp. "server": they send email. See next.config.ts. */
+export const emailForms = process.env.NEXT_PUBLIC_SITE_MODE === "server";
+
+/** Full address of a page, with the closing slash the site uses. */
+export const pageUrl = (path: string) => siteUrl + (path.endsWith("/") ? path : `${path}/`);
+
 export const telHref = (n: string) => `tel:${n.replace(/[^\d+]/g, "")}`;
 export const whatsappHref = (n: string, text?: string) =>
   `https://wa.me/${n.replace(/\D/g, "")}${text ? `?text=${encodeURIComponent(text)}` : ""}`;

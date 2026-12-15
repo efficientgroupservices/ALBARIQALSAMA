@@ -1,5 +1,5 @@
 import Script from "next/script";
-import type { InputHTMLAttributes, ReactNode } from "react";
+import type { InputHTMLAttributes, ReactNode, RefObject } from "react";
 
 type FieldProps = {
   name: string;
@@ -61,6 +61,38 @@ export function ConsentBox({ error, children }: { error?: string; children: Reac
           {error}
         </p>
       )}
+    </div>
+  );
+}
+
+/** Shown after a form opens WhatsApp. Nothing is sent until the visitor presses send there. */
+export function WhatsAppNext({
+  link,
+  panel,
+  onBack,
+  cv = false,
+}: {
+  link: string;
+  panel: RefObject<HTMLDivElement | null>;
+  onBack: () => void;
+  cv?: boolean;
+}) {
+  return (
+    <div className="form-done" ref={panel} tabIndex={-1} role="status">
+      <h3>{cv ? "Finish your application in WhatsApp" : "Finish your request in WhatsApp"}</h3>
+      <p>
+        {cv
+          ? "Your details are ready in a WhatsApp message. Press send there, then attach your CV in the same chat."
+          : "Your details are ready in a WhatsApp message. Press send there to reach us. You can also add photos in the chat."}
+      </p>
+      <div className="actions">
+        <a href={link} className="button" target="_blank" rel="noopener noreferrer">
+          Open WhatsApp
+        </a>
+        <button type="button" className="button button--outline" onClick={onBack}>
+          Start again
+        </button>
+      </div>
     </div>
   );
 }

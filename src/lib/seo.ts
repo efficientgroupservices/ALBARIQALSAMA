@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { company } from "@/data/company";
-import { siteUrl } from "./site";
+import { pageUrl, siteUrl } from "./site";
 
 export function pageMeta(title: string, description: string, path: string): Metadata {
   const full = `${title} | ${company.shortName}`;
@@ -31,7 +31,7 @@ export function businessSchema() {
     "@id": businessId,
     name: company.name,
     description: company.positioning,
-    url: siteUrl,
+    url: pageUrl("/"),
     logo: `${siteUrl}/icon-512.png`,
     image: `${siteUrl}/og.png`,
     address: {
@@ -66,7 +66,7 @@ export function serviceSchema(name: string, description: string, path: string) {
     "@type": "Service",
     name,
     description,
-    url: siteUrl + path,
+    url: pageUrl(path),
     areaServed: { "@type": "City", name: "Dubai" },
     provider: { "@id": businessId },
   };
@@ -80,7 +80,7 @@ export function breadcrumbSchema(trail: { name: string; path: string }[]) {
       "@type": "ListItem",
       position: i + 1,
       name: t.name,
-      item: siteUrl + (t.path === "/" ? "" : t.path),
+      item: pageUrl(t.path),
     })),
   };
 }

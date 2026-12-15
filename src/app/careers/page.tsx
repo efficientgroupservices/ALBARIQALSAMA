@@ -2,7 +2,7 @@ import { PageHero } from "@/components/Blocks";
 import { CareersForm } from "@/components/CareersForm";
 import { vacancies } from "@/data/vacancies";
 import { pageMeta } from "@/lib/seo";
-import { turnstileSiteKey } from "@/lib/site";
+import { emailForms, turnstileSiteKey } from "@/lib/site";
 
 export const metadata = pageMeta(
   "Careers: Technical Jobs in Dubai",
@@ -57,7 +57,11 @@ export default function Careers() {
         <div className="wrap split">
           <div className="category__head">
             <h2>Apply</h2>
-            <p>Your CV is sent to our team by email. It is not published or stored on this website.</p>
+            <p>
+              {emailForms
+                ? "Your CV is sent to our team by email. It is not published or stored on this website."
+                : "The form prepares a WhatsApp message with your details. You can attach your CV in the chat."}
+            </p>
           </div>
           <CareersForm siteKey={turnstileSiteKey} openings={vacancies.map((v) => v.title)} />
         </div>

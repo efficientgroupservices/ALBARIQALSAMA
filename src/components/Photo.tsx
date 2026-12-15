@@ -5,7 +5,7 @@ import { photos, type PhotoKey } from "@/data/photos";
 
 type Props = { name: PhotoKey; alt: string; sizes: string; priority?: boolean; className?: string };
 
-/** Uses /public/photos/<name>.jpg when it exists, otherwise the original on Unsplash. */
+/** Uses the saved photo when it exists, otherwise the original on Unsplash. See lib/image-loader.ts. */
 export function Photo({ name, alt, sizes, priority, className }: Props) {
   const photo = photos[name];
   const local = existsSync(path.join(process.cwd(), "public", "photos", `${name}.jpg`));

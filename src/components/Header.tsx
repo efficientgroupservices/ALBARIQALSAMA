@@ -18,7 +18,8 @@ const after = [
 ];
 
 export function Header() {
-  const pathname = usePathname();
+  // "/about/" and "/about" are the same page.
+  const pathname = usePathname().replace(/(.)\/$/, "$1");
   const [menu, setMenu] = useState(false);
   const [services, setServices] = useState(false);
   const header = useRef<HTMLElement>(null);
