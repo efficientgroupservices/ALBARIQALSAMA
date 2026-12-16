@@ -39,12 +39,6 @@ export const company = {
     closes: "18:00",
   } as Unverified<{ days: string[]; opens: string; closes: string }>,
 
-  /**
-   * Google Maps > Share > Embed a map > copy only the src="..." link.
-   * It must start with https://www.google.com/maps/embed
-   */
-  mapEmbedUrl: null as Unverified<string>,
-
   /** Only genuine company profiles, e.g. { name: "LinkedIn", url: "https://..." } */
   social: [
     { name: "Facebook", url: "https://www.facebook.com/albariqalsama" },

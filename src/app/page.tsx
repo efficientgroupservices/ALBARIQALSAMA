@@ -2,7 +2,6 @@ import Link from "next/link";
 import { ArrangementTable, CallToAction, LicenceNote, ProcessList, requestHref } from "@/components/Blocks";
 import { ContactList } from "@/components/ContactList";
 import { Icon } from "@/components/Icon";
-import { MapBlock } from "@/components/MapBlock";
 import { Photo } from "@/components/Photo";
 import { company } from "@/data/company";
 import {
@@ -237,12 +236,9 @@ export default function Home() {
       </section>
 
       <section className="section section--grey">
-        <div className="wrap split split--even">
-          <div>
-            <h2 style={{ marginBottom: 32 }}>Contact information</h2>
-            <ContactList full />
-          </div>
-          <MapBlock url={company.mapEmbedUrl} place={company.address ?? company.location} exact={Boolean(company.address)} />
+        <div className="wrap">
+          <h2 style={{ marginBottom: 32 }}>Contact information</h2>
+          <ContactList full />
         </div>
       </section>
 

@@ -85,12 +85,6 @@ export default function Privacy() {
         <li>
           <strong>WhatsApp</strong> handles messages you send there under its own privacy policy.
         </li>
-        {company.mapEmbedUrl && (
-          <li>
-            <strong>Google Maps</strong> loads only when you choose to show the map. Google then receives technical
-            information such as your IP address.
-          </li>
-        )}
         {gaId && (
           <li>
             <strong>Google Analytics</strong> runs only if you accept analytics cookies. It measures visits and page

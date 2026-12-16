@@ -1,7 +1,6 @@
 import { PageHero } from "@/components/Blocks";
 import { ContactList } from "@/components/ContactList";
 import { Icon } from "@/components/Icon";
-import { MapBlock } from "@/components/MapBlock";
 import { RequestForm } from "@/components/RequestForm";
 import { company } from "@/data/company";
 import { pageMeta } from "@/lib/seo";
@@ -50,15 +49,6 @@ export default function Contact() {
             <h2 style={{ marginBottom: 28 }}>Request a service</h2>
             <RequestForm siteKey={turnstileSiteKey} />
           </div>
-        </div>
-      </section>
-
-      <section className="section section--grey" aria-labelledby="map-title">
-        <div className="wrap">
-          <h2 id="map-title" style={{ marginBottom: 28 }}>
-            Find us
-          </h2>
-          <MapBlock url={company.mapEmbedUrl} place={company.address ?? company.location} exact={Boolean(company.address)} />
         </div>
       </section>
     </>

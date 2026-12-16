@@ -1,7 +1,6 @@
 import { CookieButton } from "@/components/Consent";
 import { LegalContact } from "@/components/LegalContact";
 import { LegalPage } from "@/components/LegalPage";
-import { company } from "@/data/company";
 import { pageMeta } from "@/lib/seo";
 import { gaId, turnstileSiteKey } from "@/lib/site";
 
@@ -50,14 +49,6 @@ export default function Cookies() {
       <h2>Marketing cookies</h2>
       <p>We do not use marketing or advertising cookies.</p>
 
-      {company.mapEmbedUrl && (
-        <>
-          <h2>Google Maps</h2>
-          <p>
-            The map on our website loads only when you choose to show it. Google may then set its own cookies.
-          </p>
-        </>
-      )}
 
       <h2>Your cookie preferences</h2>
       {gaId ? (
