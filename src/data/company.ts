@@ -25,9 +25,9 @@ export const company = {
   /** International format, e.g. "+971 50 123 4567" */
   whatsapp: "+971 50 166 6879" as Unverified<string>,
   email: "info@albariqalsama.com" as Unverified<string>,
-  /** Registered address, e.g. "Office 10, Example Building, Al Qusais, Dubai" */
+  /** Registered address, exactly as on the trade licence. */
   address:
-    "Office No. 209, Sharjah Islamic Building, Al Qusais 2, near Al Tawar Centre, Dubai, United Arab Emirates" as Unverified<string>,
+    "Al Barsha First Building (373-408), Al Barsha First, Dubai, United Arab Emirates" as Unverified<string>,
   /** P.O. Box number only, e.g. "12345". Shown as "P.O. Box 12345, Dubai". */
   poBox: "20835" as Unverified<string>,
   /** e.g. "Monday to Saturday, 8:00 am to 6:00 pm" */
